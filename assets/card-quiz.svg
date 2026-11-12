@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="112" viewBox="0 0 420 112" role="img" aria-label="刷題本">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161b"/><stop offset="1" stop-color="#0e0f13"/></linearGradient></defs>
-<rect x=".5" y=".5" width="419" height="111" rx="14" fill="url(#g)" stroke="#2a2d34"/>
-<rect x="0" y="22" width="5" height="68" rx="2.5" fill="#9b7bff"/>
-<text x="28" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="2.5" fill="#9b7bff">COURSEWORK</text>
-<text x="28" y="66" font-family="-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="22" font-weight="700" fill="#f4f5f7">刷題本</text>
-<text x="28" y="92" font-family="-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="14" fill="#8b909a">各科題庫、錯題本、觀念總覽</text>
-<text x="386" y="65" font-family="-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="26" fill="#9b7bff" text-anchor="end">→</text>
-</svg>
