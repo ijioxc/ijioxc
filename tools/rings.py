@@ -71,6 +71,9 @@ def ring(g):
                          f'<rect x="-81.5" y="-45.5" width="163" height="91" rx="7" fill="none" stroke="#000" stroke-opacity=".12"/>\n</g>'))
     cards.sort(key=lambda c: c[0])
     n = len(by[g])
+    # 標題太長會壓到封面：估寬度（中文 1 字寬、英數約 0.6 字寬），超過 165 px 就縮小字級
+    em = sum(1 if ord(ch) > 0x2e80 else 0.6 for ch in g)
+    fs = min(30, round(165 / em, 1))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="{g}，{n:02d} 件">
 <defs>
 <clipPath id="r"><rect width="880" height="300" rx="18"/></clipPath>
@@ -82,7 +85,7 @@ def ring(g):
 <rect width="880" height="300" fill="#ececec"/>
 <rect x="439.25" width="1.5" height="300" fill="#6c6c73"/>
 {''.join(c[1] for c in cards)}
-<text x="44" y="136" font-family="{FONT}" font-size="30" font-weight="650" fill="#111113" text-anchor="start">{g}</text>
+<text x="44" y="136" font-family="{FONT}" font-size="{fs}" font-weight="650" fill="#111113" text-anchor="start">{g}</text>
 <text x="44" y="164" font-family="{MONO}" font-size="14" fill="#6c6c73" text-anchor="start" letter-spacing="2">{n:02d} 件</text>
 </g>
 </svg>
